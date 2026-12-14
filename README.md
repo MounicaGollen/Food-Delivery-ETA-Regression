@@ -71,21 +71,6 @@ The quote-ablation result is deliberately reported: removing `estimated_delivery
 
 A feature is allowed only if its value would be known when the ETA is issued. `actual_delivery_time_minutes` is the target. `late_delivery`, `customer_rating`, `tip_amount`, `order_status` and `cancellation_reason` are removed as post-outcome fields. IDs and the high-cardinality `delivery_area` are removed for privacy and generalisation. `estimated_delivery_time_minutes` is a legitimate pre-delivery quote, but Section 11.0 shows that dropping it costs no accuracy, so the final 17-input model excludes it. `restaurant_preparation_time_minutes` is kept because it is a genuine pre-delivery driver.
 
-## Submission checklist
-
-- [ ] Slide pack submitted individually on Moodle by 17 December 2026, 12:00. Each member uploads the file with their own name in it.
-- [ ] Individual contribution slide at the end of each deck, unique to that student (content in `presentation/INDIVIDUAL_CONTRIBUTIONS.md`).
-- [ ] Coding file (`.ipynb`) uploaded with the slides.
-- [ ] Repository link added to the slide pack before submission (the local folder is not yet a git repository, so this is the one open brief item).
-- [ ] Dataset link, CC BY 4.0 licence and attribution included (Section 1.1 and Section 15).
-- [ ] AI-use disclosure completed honestly, if the module requires a separate form.
-- [ ] Presentation delivered on campus, 15–17 December 2026.
-- [ ] Every member can answer questions on any section, not only their own. Rehearse with `VIVA_QA.md`, and read `IMPLEMENTATION_ALIGNMENT.md` for the taught-versus-independent split.
-
-## AI use
-
-AI tools may support planning, learning, editing and debugging, but must not produce the final code, pipeline, results or analysis. Complete the disclosure table in Section 15.6 and keep evidence of prompts, checks and rewrites. Do not claim work you cannot explain or defend in the viva.
-
 ## References
 
 See Section 15 of the notebook for Harvard-style references, including the dataset citation:
